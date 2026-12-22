@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="İlhan Hotel Kapadokya için kurumsal otel tanıtım portalı.">
+    <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Hakkımızda & Etik | İlhan Hotel Kapadokya</title>
+    <meta name="robots" content="noindex">
+</head>
+<body>
+    <p style="margin:0;padding:10px 16px;background:#3A2418;color:#fff;text-align:center;font:400 15px/1.4 Lato,sans-serif">Bu otel kurgusaldır, site bir öğrenci projesidir. <a href="../index.html" style="color:#fff;text-decoration:underline">İlhan Yiğit Kocadere</a></p>
+    <a class="skip-link" href="#main-content">Ana içeriğe geç</a>
+    <!-- Navigasyon: tüm sayfalarda kullanılan sticky menü -->
+    <header class="site-header" id="site-header">
+        <nav class="navbar container" aria-label="Ana menü">
+            <a class="brand" href="index.html" aria-label="İlhan Hotel ana sayfa">
+                <img src="assets/icons/logo-ilhan.webp" alt="İlhan Hotel logosu" class="brand-logo">
+                <span>İlhan Hotel</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Menüyü aç veya kapat" aria-controls="primary-navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-list" id="primary-navigation">
+                <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+                <li><a href="odalar.html" class="nav-link">Odalar & Fiyatlar</a></li>
+                <li><a href="rezervasyon.html" class="nav-link">Rezervasyon</a></li>
+                <li><a href="galeri.html" class="nav-link">Galeri</a></li>
+                <li><a href="hakkimizda.html" class="nav-link active">Hakkımızda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Sayfa başlığı: hakkımızda hero alanı -->
+        <section class="page-hero about-hero" aria-labelledby="about-title">
+            <div class="container page-hero-content">
+                <p class="eyebrow">Hakkımızda & Etik</p>
+                <h1 id="about-title">Kapadokya kültüründen ilham alan butik otel</h1>
+                <p>Kurgu otel bilgileri, etik beyan ve görsel kaynakça bu sayfada yer alır.</p>
+            </div>
+        </section>
+
+        <!-- Tarihçe: vizyon, misyon ve kuruluş bilgisi -->
+        <section class="section container split-layout" aria-labelledby="history-title">
+            <div>
+                <p class="eyebrow">Tarihçe</p>
+                <h2 id="history-title">Otel hikayesi</h2>
+                <p>İlhan Hotel Kapadokya, 2026 yılında Göreme'de kurulduğu varsayılan butik bir oteldir. Otelin amacı, turistlere Kapadokya'nın doğal taş mimarisini modern konforla birlikte sunmaktır.</p>
+                <div class="mission-grid">
+                    <article>
+                        <h3>Vizyon</h3>
+                        <p>Kapadokya'da bölge kimliğini koruyan, erişilebilir ve sürdürülebilir butik konaklama anlayışını temsil etmek.</p>
+                    </article>
+                    <article>
+                        <h3>Misyon</h3>
+                        <p>Misafirlere güvenli, sıcak, yerel kültürle uyumlu ve kolay erişilebilir bir tatil deneyimi sunmak.</p>
+                    </article>
+                </div>
+            </div>
+            <img src="assets/images/gallery-reception.webp" alt="İlhan Hotel Kapadokya resepsiyon alanı" class="rounded-media">
+        </section>
+
+        <!-- İletişim: statik harita, adres ve tıklanabilir telefon -->
+        <section class="section warm-section" aria-labelledby="contact-title">
+            <div class="container contact-layout">
+                <div>
+                    <p class="eyebrow">İletişim</p>
+                    <h2 id="contact-title">Bize ulaşın</h2>
+                    <address class="large-address">
+                        Gaferli Mahallesi, Vadi Sokak No: 12<br>
+                        Göreme / Nevşehir<br>
+                        Telefon: 
+                        E-posta: <a href="mailto:info@ilhanhotel.example">info@ilhanhotel.example</a>
+                    </address>
+                </div>
+                <div class="static-map" role="img" aria-label="Göreme merkezinde İlhan Hotel konumunu temsil eden statik harita görseli">
+                    <span class="map-pin" aria-hidden="true">●</span>
+                    <strong>İlhan Hotel</strong>
+                    <p>Göreme Merkez · Kapadokya</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Etik beyanı ve kaynakça: özgünlük ve görsel bilgileri -->
+        <section class="section container" aria-labelledby="ethics-title">
+            <div class="section-heading compact">
+                <p class="eyebrow">Etik beyanı</p>
+                <h2 id="ethics-title">Özgünlük ve kaynak kullanımı</h2>
+            </div>
+            <article class="ethics-card">
+                <p>Bu proje, BGY206 Web Programlama-I dersi final projesi için hazırlanmış kurumsal otel tanıtım portalıdır. Kod yapısı HTML, CSS ve JavaScript kullanılarak özgün biçimde oluşturulmuştur. Kullanılan görseller temsili olarak Google Gemini ile üretilmiş ve README.md dosyasında ayrıca belirtilmiştir.</p>
+            </article>
+            <article class="references-card">
+                <h3>Sayfa kaynakçası özeti</h3>
+                <ul>
+                    <li>Tüm otel, oda ve hizmet görselleri: Google Gemini ile oluşturulan temsili görseller.</li>
+                    <li>Logo ve favicon: Google Gemini ile oluşturulan İlhan Butik Otel logo görselinden düzenlenmiştir.</li>
+                    <li>Fontlar: Google Fonts üzerinden Lato ve Playfair Display.</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer: iletişim ve hızlı erişim bilgileri -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="footer-brand" href="index.html">
+                    <img src="assets/icons/logo-ilhan.webp" alt="İlhan Hotel küçük logo">
+                    <span>İlhan Hotel Kapadokya</span>
+                </a>
+                <p>Kapadokya'nın taş mimarisinden ilham alan butik otel deneyimi.</p>
+            </div>
+            <div>
+                <h2>İletişim</h2>
+                <address>
+                    Gaferli Mah. Vadi Sok. No: 12, Göreme / Nevşehir<br>
+                    
+                    <a href="mailto:info@ilhanhotel.example">info@ilhanhotel.example</a>
+                </address>
+            </div>
+            <div>
+                <h2>Hızlı Menü</h2>
+                <a href="rezervasyon.html">Rezervasyon Yap</a>
+                <a href="odalar.html">Odaları İncele</a>
+                <a href="galeri.html">Galeri</a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 İlhan Hotel. BGY206 Web Programlama-I final projesi.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
